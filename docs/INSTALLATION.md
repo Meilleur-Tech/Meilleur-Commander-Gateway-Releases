@@ -87,3 +87,7 @@ Use the signed Update Center only after version 2.2.12 appears in the verified c
 ## Gateway 2.2.13 update
 
 Use the signed Update Center only after 2.2.13 appears in the verified catalog. Keep a backup and the known-good prior image. See [SHA-256 inventory](SHA256SUMS-2.2.13.txt) and [release notes](RELEASE-NOTES-2.2.13.md). Configure the exact HTTPS OAuth callback only when required.
+
+## Gateway 2.2.14 update
+
+Use the signed Update Center only after 2.2.14 appears in the verified catalog. Keep a backup and the known-good prior image. See [SHA-256 inventory](SHA256SUMS-2.2.14.txt) and [release notes](RELEASE-NOTES-2.2.14.md). Before a rollback to 2.2.10 through 2.2.13, remove firewall rules with values those versions do not know; the new state files `oauth-redirects.json` and `t_<id>.json` are ignored by 2.2.13.

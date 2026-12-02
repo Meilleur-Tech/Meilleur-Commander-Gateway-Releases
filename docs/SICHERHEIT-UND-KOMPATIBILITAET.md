@@ -74,3 +74,7 @@ The performance hotfix keeps live registration, policy, and schema-pin checks fo
 ## Gateway 2.2.13 security and compatibility
 
 Explicit HTTPS callbacks are opt-in and matched exactly; existing OAuth and PKCE checks remain active. The pinned RSA-SHA256 catalog verification and live upstream authorization and schema checks are unchanged.
+
+## Gateway 2.2.14 security and compatibility
+
+Unknown values in stored firewall rules never widen access: an allow rule with an unknown source kind, action or tool class grants nothing, a deny rule or an unknown action refuses. OAuth redirect addresses managed by the owner require the owner session and CSRF protection and follow the rules of `MC_OAUTH_HTTPS_REDIRECT_URIS`. The watchdog no longer restarts a task automatically until its process is confirmed ended. The pinned RSA-SHA256 catalog verification is unchanged; the new state files are additive and ignored by 2.2.13.

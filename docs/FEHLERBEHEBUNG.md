@@ -77,3 +77,7 @@ The upstream timing log reports connection, discovery and dispatch duration. The
 ## Gateway 2.2.13 troubleshooting
 
 For Control OAuth callback errors, check the exact HTTPS URL in the operator-configured allowlist, and retain PKCE. For upstream tools, copy the exact namespace from the catalog and omit guessed tenant/target. On an ambiguous operation outcome, stop and reconcile before retrying.
+
+## Gateway 2.2.14 troubleshooting
+
+A firewall rule with an unknown source kind, action or tool class is shown as "Unbekannte Regel" in the console: as an allow rule it grants nothing, as a deny rule or with an unknown action it refuses. Delete or replace such a rule. After a cleanup from another chat a process status reports `removed` instead of `unknown_process`. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.14.

@@ -4,20 +4,22 @@ This repository distributes binary-only Gateway and Project Worker releases for 
 
 ## Current release
 
-Gateway **2.2.12** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. It introduces compact upstream discovery, scoped catalog caching and timing. Installation on PROD remains an explicit owner action.
+Gateway **2.2.13** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. It adds explicit HTTPS OAuth callbacks, improved upstream tool guidance and per-instance cache invalidation. Installation on PROD remains an explicit owner action.
 
-- [Gateway 2.2.12 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.12)
-- [Gateway 2.2.12 release notes](docs/RELEASE-NOTES-2.2.12.md)
-- [Gateway 2.2.12 SHA-256 asset inventory](docs/SHA256SUMS-2.2.12.txt)
+- [Gateway 2.2.13 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.13)
+- [Gateway 2.2.13 release notes](docs/RELEASE-NOTES-2.2.13.md)
+- [Gateway 2.2.13 SHA-256 asset inventory](docs/SHA256SUMS-2.2.13.txt)
 - [Installation and upgrade](docs/INSTALLATION.md)
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
-## Prepared Gateway 2.2.13
+## Prepared Gateway 2.2.14
 
-The reviewed Gateway 2.2.13 adds explicit HTTPS OAuth callbacks, improved upstream tool guidance and per-instance cache invalidation. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.13.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.13.txt).
+The reviewed Gateway 2.2.14 closes a firewall fail-open for rules with unknown values, adds owner-managed OAuth redirect addresses (backend), hardens the watchdog against double starts and adds a completion proof for cleaned-up processes. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.14.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.14.txt).
 
-## Previous release
+## Previous releases
+
+Gateway **2.2.12** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.12), with [release notes](docs/RELEASE-NOTES-2.2.12.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.12.txt).
 
 Gateway **2.2.11** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.11), with [release notes](docs/RELEASE-NOTES-2.2.11.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.11.txt).
 
