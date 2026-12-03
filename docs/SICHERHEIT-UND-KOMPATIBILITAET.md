@@ -78,3 +78,7 @@ Explicit HTTPS callbacks are opt-in and matched exactly; existing OAuth and PKCE
 ## Gateway 2.2.14 security and compatibility
 
 Unknown values in stored firewall rules never widen access: an allow rule with an unknown source kind, action or tool class grants nothing, a deny rule or an unknown action refuses. OAuth redirect addresses managed by the owner require the owner session and CSRF protection and follow the rules of `MC_OAUTH_HTTPS_REDIRECT_URIS`. The watchdog no longer restarts a task automatically until its process is confirmed ended. The pinned RSA-SHA256 catalog verification is unchanged; the new state files are additive and ignored by 2.2.13.
+
+## Gateway 2.2.15 security and compatibility
+
+While the OAuth store is locked or damaged, the outgoing sign-in is rejected; it never falls back to a static token. The appearance choice is kept only in the browser and adds no permission. The pinned RSA-SHA256 catalog verification is unchanged, and 2.2.15 changes no stored format.

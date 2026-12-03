@@ -13,6 +13,10 @@ Gateway **2.2.14** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Prepared Gateway 2.2.15
+
+Gateway 2.2.15 is being prepared for release. It moves the journal of the process tools off the event loop, reports a locked or damaged OAuth store as 503 with a code, and adds an appearance setting (light, dark or automatic, default automatic). It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.15.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.15.txt).
+
 ## Previous releases
 
 Gateway **2.2.13** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.13), with [release notes](docs/RELEASE-NOTES-2.2.13.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.13.txt).

@@ -81,3 +81,7 @@ For Control OAuth callback errors, check the exact HTTPS URL in the operator-con
 ## Gateway 2.2.14 troubleshooting
 
 A firewall rule with an unknown source kind, action or tool class is shown as "Unbekannte Regel" in the console: as an allow rule it grants nothing, as a deny rule or with an unknown action it refuses. Delete or replace such a rule. After a cleanup from another chat a process status reports `removed` instead of `unknown_process`. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.14.
+
+## Gateway 2.2.15 troubleshooting
+
+An OAuth sign-in endpoint that answers 503 with `store_locked` reports a temporary lock: retry after the `Retry-After` of 5 seconds. `store_corrupt` and `store_unreadable` do not pass by themselves: check the file or restore it from the backup. After a start with a locked or damaged store a new sign-in through the gateway needs a restart (for a damaged store only after the file is repaired or restored). A `start` of a process tool that answers `process_journal_busy` has sent nothing; repeat it. An owner guard run ends at once with `ok: false` when its process reports `removed`, `orphaned` or `target_restarted`. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.15.
