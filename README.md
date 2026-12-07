@@ -13,6 +13,10 @@ Gateway **2.2.15** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Prepared Gateway 2.2.16
+
+Gateway 2.2.16 is being prepared for release. It puts live and logged traffic in the MCP console into one tab with a time range and other filters (up to 500 entries while the view is paused), keeps more of the call log (up to 14,000 allowed calls and 6,000 refusals, still at most 30 days), and holds back only the upstream tools whose schema changed instead of the whole connection. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.16.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.16.txt).
+
 ## Previous releases
 
 Gateway **2.2.14** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.14), with [release notes](docs/RELEASE-NOTES-2.2.14.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.14.txt).

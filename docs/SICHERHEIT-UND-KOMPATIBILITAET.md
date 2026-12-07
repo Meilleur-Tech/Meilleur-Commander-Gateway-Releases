@@ -82,3 +82,7 @@ Unknown values in stored firewall rules never widen access: an allow rule with a
 ## Gateway 2.2.15 security and compatibility
 
 While the OAuth store is locked or damaged, the outgoing sign-in is rejected; it never falls back to a static token. The appearance choice is kept only in the browser and adds no permission. The pinned RSA-SHA256 catalog verification is unchanged, and 2.2.15 changes no stored format.
+
+## Gateway 2.2.16 security and compatibility
+
+The call log keeps metadata only, never arguments or results. New for each call are the duration, the response size and a stable error code. The log holds up to 14,000 allowed calls and 6,000 refusals for at most 30 days. A held upstream tool stays blocked: every call still checks its schema against the pin. The console shows a NOC scope as "bereits gewährt" (already granted) only for a confirmed sign-in. The pinned RSA-SHA256 catalog verification is unchanged. Going back to 2.2.15 is tested; it drops, at the next cleanup, every log entry beyond 2,000 allowed calls and 1,000 refusals (up to 17,000 entries with a full log). Going back to older versions is not tested and not recommended.
