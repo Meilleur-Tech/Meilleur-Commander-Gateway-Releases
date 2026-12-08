@@ -13,6 +13,10 @@ Gateway **2.2.17** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Prepared Gateway 2.2.18
+
+Gateway 2.2.18 is being prepared for release. If the rule set cannot be read, the gateway refuses instead of letting a call through; the dry run of the rule API shows the management consequence correctly; the retention cleanup skips sessions that are pinned when it checks them. A button also opens the rule behind an "allowed by rule #N" row. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.18.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.18.txt).
+
 ## Previous releases
 
 Gateway **2.2.16** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.16), with [release notes](docs/RELEASE-NOTES-2.2.16.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.16.txt).

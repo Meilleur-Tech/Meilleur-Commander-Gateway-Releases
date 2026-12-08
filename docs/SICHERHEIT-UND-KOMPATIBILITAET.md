@@ -90,3 +90,7 @@ The call log keeps metadata only, never arguments or results. New for each call 
 ## Gateway 2.2.17 security and compatibility
 
 The hint on covered rules is computed in the browser from the saved rule list; it adds no permission and changes no decision of the gateway. The rule editor and the colour scheme change no API, no rule format and no stored data. The rule export is a single read of the existing policy interface in one consistent read; it changes no rule. The file holds a fixed list of fields and no credentials or tokens; a client source appears only as a fingerprint (a global rule has `*`). Comments and alias names are exported only with the tick set at the click, in plain text as entered. The pinned RSA-SHA256 catalog verification is unchanged. Going back to 2.2.16 is tested by a downgrade probe from 2.2.17 to 2.2.16 (47 steps, no failure); going back to older versions is not tested and not recommended.
+
+## Gateway 2.2.18 security and compatibility
+
+A rule set that cannot be read leads to a refusal, not to a pass. The pinned RSA-SHA256 catalog verification is unchanged. Rolling back to 2.2.17 is tested with the downgrade probe. Going back to older versions is not tested and not recommended.
