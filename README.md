@@ -4,20 +4,18 @@ This repository distributes binary-only Gateway and Project Worker releases for 
 
 ## Current release
 
-Gateway **2.2.16** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. It puts live and logged traffic in the MCP console into one tab with a time range and other filters (up to 500 entries while the view is paused), keeps more of the call log (up to 14,000 allowed calls and 6,000 refusals, still at most 30 days), and holds back only the upstream tools whose schema changed instead of the whole connection. Rolling back to 2.2.15 is tested and cuts the log back to its old limits (up to 17,000 entries are lost at the next cleanup when the log is full); rolling back to older versions is not tested and not recommended. Installation on PROD remains an explicit owner action.
+Gateway **2.2.17** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. It marks rules that an earlier active rule fully covers ("covered by rule #N"), lets the MCP console's rule editor pick the server and tool from the known connections, and adds the colour scheme "Blau" to the new interface (UI3). The rules tab can export the saved rule set as a JSON file that changes no rule; comments and alias names are included only when the tick is set at the click. Rolling back to 2.2.16 is tested by a downgrade probe from 2.2.17 to 2.2.16 (47 steps, no failure); rolling back to older versions is not tested and not recommended. Installation on PROD remains an explicit owner action.
 
-- [Gateway 2.2.16 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.16)
-- [Gateway 2.2.16 release notes](docs/RELEASE-NOTES-2.2.16.md)
-- [Gateway 2.2.16 SHA-256 asset inventory](docs/SHA256SUMS-2.2.16.txt)
+- [Gateway 2.2.17 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.17)
+- [Gateway 2.2.17 release notes](docs/RELEASE-NOTES-2.2.17.md)
+- [Gateway 2.2.17 SHA-256 asset inventory](docs/SHA256SUMS-2.2.17.txt)
 - [Installation and upgrade](docs/INSTALLATION.md)
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
-## Prepared Gateway 2.2.17
-
-Gateway 2.2.17 is being prepared for release. It marks rules that an earlier active rule fully covers, lets the MCP console's rule editor pick the server and tool from the known connections, and adds the colour scheme "Blau" to the new interface (UI3). The rules tab can export the saved rule set as a JSON file that changes no rule. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.17.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.17.txt).
-
 ## Previous releases
+
+Gateway **2.2.16** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.16), with [release notes](docs/RELEASE-NOTES-2.2.16.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.16.txt).
 
 Gateway **2.2.15** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.15), with [release notes](docs/RELEASE-NOTES-2.2.15.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.15.txt).
 
