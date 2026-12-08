@@ -4,20 +4,18 @@ This repository distributes binary-only Gateway and Project Worker releases for 
 
 ## Current release
 
-Gateway **2.2.17** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. It marks rules that an earlier active rule fully covers ("covered by rule #N"), lets the MCP console's rule editor pick the server and tool from the known connections, and adds the colour scheme "Blau" to the new interface (UI3). The rules tab can export the saved rule set as a JSON file that changes no rule; comments and alias names are included only when the tick is set at the click. Rolling back to 2.2.16 is tested by a downgrade probe from 2.2.17 to 2.2.16 (47 steps, no failure); rolling back to older versions is not tested and not recommended. Installation on PROD remains an explicit owner action.
+Gateway **2.2.18** is the current RSA-SHA256 signed Public Latest for supported x86_64 Debian/Ubuntu Linux VM and Unraid hosts. If the rule set cannot be read, the gateway now refuses instead of letting a call through; the dry run of the rule API shows the management consequence correctly; the retention cleanup skips sessions that are pinned when it checks them. A button also opens the rule behind an "allowed by rule #N" row. Rolling back to 2.2.17 is tested with the downgrade probe. Rolling back to older versions is not tested and not recommended. Installation on PROD remains an explicit owner action.
 
-- [Gateway 2.2.17 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.17)
-- [Gateway 2.2.17 release notes](docs/RELEASE-NOTES-2.2.17.md)
-- [Gateway 2.2.17 SHA-256 asset inventory](docs/SHA256SUMS-2.2.17.txt)
+- [Gateway 2.2.18 official public release](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.18)
+- [Gateway 2.2.18 release notes](docs/RELEASE-NOTES-2.2.18.md)
+- [Gateway 2.2.18 SHA-256 asset inventory](docs/SHA256SUMS-2.2.18.txt)
 - [Installation and upgrade](docs/INSTALLATION.md)
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
-## Prepared Gateway 2.2.18
-
-Gateway 2.2.18 is being prepared for release. If the rule set cannot be read, the gateway refuses instead of letting a call through; the dry run of the rule API shows the management consequence correctly; the retention cleanup skips sessions that are pinned when it checks them. A button also opens the rule behind an "allowed by rule #N" row. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.18.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.18.txt).
-
 ## Previous releases
+
+Gateway **2.2.17** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.17), with [release notes](docs/RELEASE-NOTES-2.2.17.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.17.txt).
 
 Gateway **2.2.16** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.16), with [release notes](docs/RELEASE-NOTES-2.2.16.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.16.txt).
 
