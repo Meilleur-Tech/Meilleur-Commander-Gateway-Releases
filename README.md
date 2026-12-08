@@ -13,6 +13,10 @@ Gateway **2.2.16** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Prepared Gateway 2.2.17
+
+Gateway 2.2.17 is being prepared for release. It marks rules that an earlier active rule fully covers, lets the MCP console's rule editor pick the server and tool from the known connections, and adds the colour scheme "Blau" to the new interface (UI3). The rules tab can export the saved rule set as a JSON file that changes no rule. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.17.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.17.txt).
+
 ## Previous releases
 
 Gateway **2.2.15** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.15), with [release notes](docs/RELEASE-NOTES-2.2.15.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.15.txt).

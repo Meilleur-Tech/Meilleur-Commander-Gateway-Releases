@@ -99,3 +99,7 @@ Use the signed Update Center only after 2.2.15 appears in the verified catalog. 
 ## Gateway 2.2.16 update
 
 Use the signed Update Center only after 2.2.16 appears in the verified catalog. Keep a backup and the known-good prior image. See the [SHA-256 inventory](SHA256SUMS-2.2.16.txt) and [release notes](RELEASE-NOTES-2.2.16.md). A return to 2.2.15 is tested; it trims the gateway's call log (shown in the MCP console) to its old limits (2,000 allowed calls and 1,000 refusals) at the next cleanup: with a full log, 17,000 entries are lost. A return to older versions is not tested and not recommended. Nothing else breaks; the new columns of the call log are additive.
+
+## Gateway 2.2.17 update
+
+Use the signed Update Center only after 2.2.17 appears in the verified catalog. Keep a backup and the known-good prior image. See the [SHA-256 inventory](SHA256SUMS-2.2.17.txt) and [release notes](RELEASE-NOTES-2.2.17.md). A return to 2.2.16 is tested: a downgrade probe from 2.2.17 to 2.2.16 ran 47 steps without a failure. 2.2.17 changes no stored format (the persistent schema check passes: additive and declared); the colour scheme is kept only in the browser. A return to older versions is not tested and not recommended.
