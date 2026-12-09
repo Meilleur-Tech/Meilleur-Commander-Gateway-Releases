@@ -13,6 +13,10 @@ Gateway **2.2.18** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Prepared Gateway 2.2.19
+
+Gateway 2.2.19 is being prepared for release. At a tool call in the MCP console, "Why?" shows, where possible, which rules the gateway checks under today's rule set and which one decides. The gateway refuses HEAD requests to sign-in callbacks. It is not installable until its signed catalog and immutable release are published. [Release notes](docs/RELEASE-NOTES-2.2.19.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.19.txt).
+
 ## Previous releases
 
 Gateway **2.2.17** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.17), with [release notes](docs/RELEASE-NOTES-2.2.17.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.17.txt).

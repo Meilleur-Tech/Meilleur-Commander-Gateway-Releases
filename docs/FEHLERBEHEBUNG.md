@@ -97,3 +97,7 @@ A rule marked "wird von Regel #N verdeckt, greift nie" is fully covered by an ea
 ## Gateway 2.2.18 troubleshooting
 
 If the gateway refuses a call because the rule set could not be read, check the rule store and try again. The retention cleanup skips sessions that are pinned when it checks them: pin a session before the cleanup, and pin it again if it was changed at the same time. The button behind an "allowed by rule #N" row opens the rule; the number is its position in the saved rule set, and with unsaved changes the editor can number it differently. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.18.
+
+## Gateway 2.2.19 troubleshooting
+
+A HEAD request to a sign-in callback is refused; use GET. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.19.

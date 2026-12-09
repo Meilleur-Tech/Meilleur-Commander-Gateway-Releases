@@ -94,3 +94,7 @@ The hint on covered rules is computed in the browser from the saved rule list; i
 ## Gateway 2.2.18 security and compatibility
 
 A rule set that cannot be read leads to a refusal, not to a pass. The pinned RSA-SHA256 catalog verification is unchanged. Rolling back to 2.2.17 is tested with the downgrade probe. Going back to older versions is not tested and not recommended.
+
+## Gateway 2.2.19 security and compatibility
+
+The gateway refuses HEAD requests to sign-in callbacks. The pinned RSA-SHA256 catalog verification is unchanged. Rolling back to 2.2.18 is tested with the downgrade probe. Going back to older versions is not tested and not recommended.

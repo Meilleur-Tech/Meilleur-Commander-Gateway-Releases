@@ -1,0 +1,4 @@
+a6cdf105b47f544eff5c26bc9a969cf54468d6a00a53554eab29eae72e77547c  INSTALL.md
+860d61cc439a4de6c92dd4d19c3d760e1881517ab8f4038f90272746cc94906c  meilleur-commander-2.2.19-platform-release.json
+024597c02fa785f37ad0b32ca073c474b7ded52669f2ff80bb380e89054348ed  meilleur-commander-linux-vm-2.2.19.tar.gz
+7e293ab213fb3b473d6a7575b72e204098e84b34c8ccbb3545a752aea2ef3dde  meilleur-commander-unraid-2.2.19.tar.gz
