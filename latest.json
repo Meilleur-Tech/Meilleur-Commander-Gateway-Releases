@@ -1,25 +1,25 @@
 {
   "channel": "beta",
-  "gateway_oci_digest": "sha256:e00aa94ba46a4e9dd6d6a71fb73eec808c3ef61b9ec07ff1132af939d4498626",
+  "gateway_oci_digest": "sha256:c5b5784cafbb8f803e6d3f2d3dfc380ae310fb0fb028c49bb9604bd4b2da53f3",
   "kits": {
     "linux-vm": {
-      "bytes": 983095153,
-      "sha256": "c20603839b9dcb6e89405362a7cb81e7321ef96595bcb0d5490ea640fe4315ee",
-      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/download/v2.2.18/meilleur-commander-linux-vm-2.2.18.tar.gz"
+      "bytes": 983224048,
+      "sha256": "024597c02fa785f37ad0b32ca073c474b7ded52669f2ff80bb380e89054348ed",
+      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/download/v2.2.19/meilleur-commander-linux-vm-2.2.19.tar.gz"
     },
     "unraid": {
-      "bytes": 983105677,
-      "sha256": "779f182d696e4a66ea8304ebaf7c20a14df5675a468fc4d1033d456672bf2b89",
-      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/download/v2.2.18/meilleur-commander-unraid-2.2.18.tar.gz"
+      "bytes": 983234336,
+      "sha256": "7e293ab213fb3b473d6a7575b72e204098e84b34c8ccbb3545a752aea2ef3dde",
+      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/download/v2.2.19/meilleur-commander-unraid-2.2.19.tar.gz"
     }
   },
-  "notes": "# Fabric Commander Gateway 2.2.18\n\n**Version:** 2.2.18\n**Freigegebener Source-Commit:** `591184c4b3a50194c5e1cbbbc6376373680e1abe`\n**Plattformen:** x86_64 Debian/Ubuntu Linux-VM und Unraid.\n\n## \u00c4nderungen gegen\u00fcber 2.2.17\n\n- **MCP-Firewall:** Kann das Regelwerk nicht gelesen werden, lehnt das Gateway ab, statt durchzulassen.\n- **Probelauf der Regel-API:** Er zeigt die Verwaltungsfolge korrekt an.\n- **Regel \u00f6ffnen:** Auch bei \u201eErlaubt durch Regel #N\u201c \u00f6ffnet ein Knopf die Regel; #N ist ihre Position im gespeicherten Regelwerk.\n- **Sitzungen:** Die Aufr\u00e4umrunde \u00fcberspringt Sitzungen, die bei ihrer Pr\u00fcfung angeheftet sind; bitte vor dem Aufr\u00e4umen anheften und bei gleichzeitiger \u00c4nderung derselben Sitzung erneut anheften.\n- **Intern:** Ein Speicher f\u00fcr Mitschnitte: interne Vorbereitung, ohne Oberfl\u00e4che.\n\n## Installation und Update\n\nBeide binary-only-Kits werden \u00fcber den RSA-SHA256-signierten Gateway-Katalog und die gebundenen SHA-256-Pr\u00fcfsummen angeboten. \u00dcber das Gateway Update Center bewusst installieren, erst wenn 2.2.18 im gepr\u00fcften Katalog erscheint; vorher Backup pr\u00fcfen, das bekannte gesunde Vorg\u00e4nger-Image behalten.\n\n## Rollback auf 2.2.17\n\nDie Recovery Plane stellt bei fehlgeschlagenem Update den bekannten gesunden Vorg\u00e4nger wieder her. Der R\u00fcckweg auf 2.2.17 ist mit der Downgrade-Probe gepr\u00fcft. F\u00fcr \u00e4ltere Versionen ist der R\u00fcckweg nicht gepr\u00fcft und nicht empfohlen.\n\n## Kompatibilit\u00e4t und Sicherheit\n\nNative Desktop-Clients haben separate Releasekan\u00e4le. Katalogsignatur, Quellidentit\u00e4t, Paketpr\u00fcfsummen und Recovery-Checks bleiben verbindlich.",
-  "published_at": "2026-12-08T17:08:05Z",
+  "notes": "# Fabric Commander Gateway 2.2.19\n\n**Version:** 2.2.19\n**Freigegebener Source-Commit:** `afd98e668543dc2ea03be148d9dfac23fd33270f`\n**Plattformen:** x86_64 Debian/Ubuntu Linux-VM und Unraid.\n\n## \u00c4nderungen gegen\u00fcber 2.2.18\n\n- **Warum?:** An einem Werkzeugaufruf in der MCP-Konsole zeigt \u201eWarum?\u201c, wenn m\u00f6glich, welche Regeln das Gateway nach dem heutigen Regelwerk pr\u00fcft und welche entscheidet.\n- **HEAD-Anfragen:** Das Gateway lehnt HEAD-Anfragen an Anmelde-R\u00fcckrufen ab.\n- **Weniger Ruckeln:** Das Gateway soll unter Last weniger ruckeln und seltener \u201eGateway nicht best\u00e4tigt\u201c melden; die Wirkung im Einsatz ist noch nicht gemessen.\n- **Intern:** Eine gemeinsame Lese-Schicht f\u00fcr das Regelwerk und Korrekturen an zwei Tests: ohne Oberfl\u00e4che.\n\n## Installation und Update\n\nBeide binary-only-Kits werden \u00fcber den RSA-SHA256-signierten Gateway-Katalog und die gebundenen SHA-256-Pr\u00fcfsummen angeboten. \u00dcber das Gateway Update Center bewusst installieren, erst wenn 2.2.19 im gepr\u00fcften Katalog erscheint; vorher Backup pr\u00fcfen, das bekannte gesunde Vorg\u00e4nger-Image behalten.\n\n## Rollback auf 2.2.18\n\nDie Recovery Plane stellt bei fehlgeschlagenem Update den bekannten gesunden Vorg\u00e4nger wieder her. Der R\u00fcckweg auf 2.2.18 ist mit der Downgrade-Probe gepr\u00fcft. F\u00fcr \u00e4ltere Versionen ist der R\u00fcckweg nicht gepr\u00fcft und nicht empfohlen.\n\n## Kompatibilit\u00e4t und Sicherheit\n\nNative Desktop-Clients haben separate Releasekan\u00e4le. Katalogsignatur, Quellidentit\u00e4t, Paketpr\u00fcfsummen und Recovery-Checks bleiben verbindlich.",
+  "published_at": "2026-12-09T12:11:04Z",
   "schema": "meilleur-commander-gateway-update/v2",
-  "source_sha": "591184c4b3a50194c5e1cbbbc6376373680e1abe",
-  "source_tree": "1983c07f6ea5968c2b84dbc39b5caadebc0893af",
+  "source_sha": "afd98e668543dc2ea03be148d9dfac23fd33270f",
+  "source_tree": "b08cc93379e75e35f8c1813344e58119f25ad72c",
   "status": "published",
-  "tag": "v2.2.18",
-  "version": "2.2.18",
-  "worker_oci_digest": "sha256:c8ec837c78bb423d8880b2ec9728056b5dfb21aec067173448243b50980857be"
+  "tag": "v2.2.19",
+  "version": "2.2.19",
+  "worker_oci_digest": "sha256:fff4b7a978f3b31bb29bceb8f1b3f9af3006b7ed1a47d31ac388c79ac152e37b"
 }
