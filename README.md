@@ -13,6 +13,12 @@ Gateway **2.2.19** is the current RSA-SHA256 signed Public Latest for supported 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Gateway 2.2.20 release candidate
+
+Gateway **2.2.20** is in preparation and not yet in the signed catalog. Its catalog will be signed with Sigstore instead of RSA: a gateway accepts it when its kit brings the Sigstore verifier (from 2.2.16 with cosign and TrustedRoot in the kit) and the verifier starts on the host. A gateway without such a verifier gets no update and its Update Center reports "Katalog nicht erreichbar oder Signatur ungültig"; install a kit from 2.2.16 or later first.
+
+- [Gateway 2.2.20 release notes](docs/RELEASE-NOTES-2.2.20.md)
+
 ## Previous releases
 
 Gateway **2.2.18** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.18), with [release notes](docs/RELEASE-NOTES-2.2.18.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.18.txt).

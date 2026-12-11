@@ -101,3 +101,7 @@ If the gateway refuses a call because the rule set could not be read, check the 
 ## Gateway 2.2.19 troubleshooting
 
 A HEAD request to a sign-in callback is refused; use GET. If the update is not offered, verify the signed catalog and the immutable release assets of 2.2.19.
+
+## Gateway 2.2.20 troubleshooting
+
+If the Update Center reports "Katalog nicht erreichbar oder Signatur ungültig" once 2.2.20 is published, the gateway may have no ready Sigstore verifier: its kit is 2.2.15 or older, cosign or the TrustedRoot is missing, or cosign cannot start on the host (for example a mount with `noexec`). Install a kit from 2.2.16 or later first, then update. If "Sperren …" in the traffic view offers no quick block, its preview names the reason, for example "Bereits abgelehnt durch Regel #N" or a request to reload the rules.
