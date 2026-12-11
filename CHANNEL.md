@@ -5,7 +5,8 @@ This **public** repository distributes audited, distributable Meilleur Commander
 ## Catalog
 
 - `latest.json` — schema `meilleur-commander-gateway-update/v2`, channel `beta`: version, tag, source SHA/tree, Gateway and Project Worker OCI digests, release notes and per-platform kit URL, SHA-256 and size.
-- `latest.json.sig` — base64 RSA-SHA256 signature over the exact bytes of `latest.json`.
+- `latest.json.sigstore.json` — from 2.2.20 the Sigstore bundle (keyless, identity `gateway-release-sign.yml@refs/heads/main` of `Meilleur-Tech/Meilleur-Commander`) over the exact bytes of `latest.json`; it replaces `latest.json.sig`. Hosts with kit 2.2.15 or older (without the Sigstore verifier) are no longer offered an update.
+- `latest.json.sig` — up to 2.2.19: base64 RSA-SHA256 signature over the exact bytes of `latest.json`; removed with the first Sigstore-only catalog.
 
 Gateways fetch both anonymously from `https://raw.githubusercontent.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/main/latest.json` (+ `.sig`), verify the signature with the public key shipped in their installed kit, accept only kit URLs on this repository's immutable release tag, download the kit, verify size, SHA-256 and the kit's embedded release identity, take a backup and install through their host recovery plane with automatic rollback. A catalog without a valid signature is ignored. Only versions newer than the installed one are offered.
 
@@ -14,7 +15,7 @@ Gateways fetch both anonymously from `https://raw.githubusercontent.com/Meilleur
 1. A release is built from an exact source commit of `Meilleur-Tech/Meilleur-Commander` and QA-tested.
 2. Every kit is audited for secrets, private keys and installation-specific data before it is published here.
 3. The versioned GitHub release (prerelease only for beta-version identifiers) with kits, manifest, `SHA256SUMS`, `INSTALL.md`, and the signed catalog pair is published first and verified by an anonymous download.
-4. Only then are `latest.json` and `latest.json.sig` updated together in one commit.
+4. Only then are `latest.json` and its signature updated together in one commit: from 2.2.20 `latest.json` and `latest.json.sigstore.json` (the same commit removes `latest.json.sig`); up to 2.2.19 `latest.json` and `latest.json.sig`.
 
 Platform kits that fail the distribution audit are withheld (2.1.0-beta.21: Unraid kit withheld; from 2.1.0-beta.21.1 both kits are published). From 2.1.0-beta.23, installed gateways accept stable releases (2.1.0, 2.1.1, …) on this same signed `beta` channel; a stable sorts after its Betas and a Beta is never offered over an installed stable. Licensing/entitlement enforcement is a later, separate extension.
 
@@ -82,6 +83,12 @@ Kanonischer Owner-Beschluss: [Commander #1537](https://github.com/Meilleur-Tech/
 [#1762](https://github.com/Meilleur-Tech/Meilleur-Commander/issues/1762).
 Diese jüngere Entscheidung ersetzt ältere Sätze über ein zweites
 Public-Owner-GO; die separate PROD-GO-Regel bleibt unverändert.
+
+## Sigstore-only ab Gateway 2.2.20 (ersetzt die RSA-Schritte 3 bis 5 unten)
+
+3. Signieren keyless im Signier-Workflow `gateway-release-sign` des Quell-Repos mit `sign=true` (GitHub-Identität des Workflows, öffentlicher Sigstore-Protokolleintrag); kein privater Schlüssel. Der Publisher prüft das Bundle vor dem ersten Schreibschritt mit gepinntem cosign und TrustedRoot gegen die Identität der Policy.
+4. `gh release create vX.Y.Z --draft` mit **allen sieben Assets**: beide unveränderten Kits, Plattformmanifest, `INSTALL.md`, `SHA256SUMS`, `latest.json` und `latest.json.sigstore.json` (statt `latest.json.sig`). Jedes Kit trägt den Sigstore-Prüfer; SHA-256 und Größen gegen GitHub prüfen, immutable veröffentlichen, anonym nachlesen.
+5. **Erst danach** `main/latest.json` **und** `main/latest.json.sigstore.json` in einem einzigen Commit aktualisieren; derselbe Commit entfernt `latest.json.sig`. Katalog und Bundle werden nach dem Commit byte-genau zurückgelesen. Hosts mit Kit bis 2.2.15 (ohne Sigstore-Prüfer) bekommen danach kein Update mehr angeboten.
 
 ## Verbindlicher Owner-Standardprozess ab Gateway 2.2.1 · #1537
 
