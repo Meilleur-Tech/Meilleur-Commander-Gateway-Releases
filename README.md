@@ -15,6 +15,12 @@ Correction to the 2.2.20 `INSTALL.md` asset: the signed catalog covers the kits 
 - [Troubleshooting](docs/FEHLERBEHEBUNG.md)
 - [Security and compatibility](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
+## Gateway 2.2.21 release candidate
+
+Gateway **2.2.21** is in preparation and not yet in the signed catalog; it is signed with Sigstore like 2.2.20.
+
+- [Gateway 2.2.21 release notes](docs/RELEASE-NOTES-2.2.21.md)
+
 ## Previous releases
 
 Gateway **2.2.19** remains available at its immutable [release tag](https://github.com/Meilleur-Tech/Meilleur-Commander-Gateway-Releases/releases/tag/v2.2.19), with [release notes](docs/RELEASE-NOTES-2.2.19.md) and [SHA-256 inventory](docs/SHA256SUMS-2.2.19.txt).

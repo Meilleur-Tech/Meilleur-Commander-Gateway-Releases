@@ -102,3 +102,7 @@ The gateway refuses HEAD requests to sign-in callbacks. The pinned RSA-SHA256 ca
 ## Gateway 2.2.20 Sigstore catalog signature
 
 From 2.2.20 the beta catalog is signed with Sigstore by the signing workflow of the source repository, without an RSA signature; the bundle `latest.json.sigstore.json` takes the place of `latest.json.sig`. A gateway checks it with the cosign and TrustedRoot pinned in its kit and the workflow identity of the kit's Sigstore policy. A gateway that has accepted a Sigstore catalog once accepts only Sigstore catalogs afterwards. A gateway without a ready verifier (kit 2.2.15 or older, or cosign and TrustedRoot missing) gets no 2.2.20 update. Source identity, kit SHA-256 values and recovery checks stay binding.
+
+## Gateway 2.2.21 security and compatibility
+
+The file tools refuse, with the text "protected path", the paths of the secret mounts, of the LLM provider keys and, on Linux, of `/proc/self`; processes started through `start_process` can read `/proc/self/environ` while they run in the same container and as the same user, and under macOS the check is not measured. The audit log and the session journal replace Google keys, Groq keys and registered secrets; an unregistered key without a known prefix is not recognized. The Sigstore catalog signature, source identity, SHA-256 values and recovery checks stay binding.

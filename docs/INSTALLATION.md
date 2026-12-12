@@ -115,3 +115,7 @@ Use the signed Update Center only after 2.2.19 appears in the verified catalog. 
 ## Gateway 2.2.20 update
 
 Use the signed Update Center only after 2.2.20 appears in the verified catalog. Keep a backup and the known-good prior image. See the [SHA-256 inventory](SHA256SUMS-2.2.20.txt) and [release notes](RELEASE-NOTES-2.2.20.md). The 2.2.20 catalog is signed with Sigstore (bundle `latest.json.sigstore.json`) instead of RSA. A gateway accepts it when its kit brings the Sigstore verifier (from 2.2.16 with cosign and TrustedRoot in the kit) and the verifier starts on the host. A gateway without such a verifier gets no update; install a kit from 2.2.16 or later first, from the immutable release assets after checking `SHA256SUMS`. 2.2.19 can keep reading and using the data stored by 2.2.20 (measured with the downgrade probe); going back uses the known-good image kept on the host, a separate operating step the probe does not cover. Rolling back to older versions is not tested and not recommended.
+
+## Gateway 2.2.21 update
+
+Use the signed Update Center once 2.2.21 appears in the verified catalog. Keep a backup and the known-good prior image. See the [SHA-256 inventory](SHA256SUMS-2.2.21.txt) and [release notes](RELEASE-NOTES-2.2.21.md). 2.2.20 can keep reading and using the data stored by 2.2.21 (measured with the downgrade probe); groups of rules are unknown there. Going back uses the known-good image kept on the host, a separate operating step the probe does not cover. Rolling back to older versions is not tested and not recommended.
